@@ -1,0 +1,8 @@
+version: '3.3'
+
+services:
+  web:
+    build: .
+    restart: always
+    environment:
+      - SERVICE_FQDN_WEB_80
